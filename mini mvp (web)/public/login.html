@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Connexion - PDailySIS</title>
+    <meta name="description" content="Connectez-vous à votre espace PDailySIS via votre code personnel ou QR code.">
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="login-body">
+    <div class="login-container">
+        <!-- Left Side: Login Form -->
+        <div class="login-form-side">
+            <header class="login-header">
+                <div class="logo">
+                    <span class="p">P</span>Daily<span class="sis">SIS</span>
+                </div>
+            </header>
+
+            <div class="login-content">
+                <div class="tabs">
+                    <button class="tab active" data-tab="code">Code</button>
+                    <button class="tab" data-tab="personnel">Personnel</button>
+                </div>
+
+                <div class="tab-content" id="code-content">
+                    <p class="helper-text">Le code vous a été remis par votre centre de dialyse lors de l'inscription</p>
+                    
+                    <div class="qr-scan-box">
+                        <div class="qr-icon-wrapper">
+                            <i data-lucide="qr-code"></i>
+                        </div>
+                        <span>Scanner Code QR</span>
+                    </div>
+
+                    <div class="input-group">
+                        <div class="input-wrapper">
+                            <input type="password" id="patientCode" placeholder="Votre Code">
+                            <button class="toggle-password" aria-label="Afficher le code">
+                                <i data-lucide="eye-off"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <button class="submit-btn" id="loginBtn">Se connecter</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Right Side: Decorative Image -->
+        <div class="login-image-side">
+            <img src="skyscraper_background_1778933983397.png" alt="Architecture moderne">
+        </div>
+    </div>
+
+    <script src="login-script.js"></script>
+</body>
+</html>

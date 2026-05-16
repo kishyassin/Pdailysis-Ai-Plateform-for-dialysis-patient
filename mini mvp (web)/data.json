@@ -1,0 +1,64 @@
+{
+  "patients": [
+    {
+      "id": "FDAILA",
+      "name": "FDAILA AIT MHAND",
+      "status": "Stable",
+      "statusClass": "stable",
+      "weight": "75 Kg",
+      "bp": "1445",
+      "updated": "à l'instant",
+      "badges": [
+        1,
+        0,
+        2,
+        0
+      ]
+    },
+    {
+      "id": "ZAOUAK",
+      "name": "EL HASSAN ZAOUAK",
+      "status": "Stable",
+      "statusClass": "stable",
+      "weight": "82 Kg",
+      "bp": "130/80",
+      "updated": "il y a 4 heures",
+      "badges": [
+        1,
+        0,
+        2,
+        0
+      ]
+    }
+  ],
+  "prescriptions": [
+    {
+      "id": 1,
+      "patientId": "FDAILA",
+      "time": "09:00",
+      "type": "Poche STAYSAFE 1,5% 2L",
+      "volume": "2000 mL",
+      "status": "completed"
+    },
+    {
+      "id": 2,
+      "patientId": "FDAILA",
+      "time": "13:00",
+      "type": "Poche STAYSAFE 2,3% 2L",
+      "volume": "1800 mL",
+      "status": "pending"
+    }
+  ],
+  "dailyLogs": {
+    "FDAILA": {
+      "2026-05-16": {
+        "morningForm": {
+          "weight": "75",
+          "bp": "1445",
+          "diurese": "50",
+          "oedemes": "Légers"
+        }
+      }
+    }
+  }
+}

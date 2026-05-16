@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Détails de l'échange - PDailySIS</title>
+    <meta name="description" content="Enregistrez les détails de votre échange de dialyse péritonéale.">
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="exchange-body">
+    <div class="app-container">
+        <header class="header">
+            <button class="icon-btn back-btn" aria-label="Retour" onclick="history.back()">
+                <i data-lucide="arrow-left"></i>
+            </button>
+            <h1>Détails de l'échange</h1>
+            <div style="width: 40px;"></div> <!-- Spacer for symmetry -->
+        </header>
+
+        <main class="content">
+            <div class="exchange-title-group">
+                <h2>Détails de l'échange</h2>
+                <p class="subtitle">Informations sur la session programmée</p>
+            </div>
+
+            <div class="info-card-highlight">
+                <div class="info-row">
+                    <span>Temps programmé</span>
+                    <span class="value blue">13:00</span>
+                </div>
+                <div class="info-row">
+                    <span>Volume total</span>
+                    <span class="value blue">1800 mL</span>
+                </div>
+                <div class="info-row">
+                    <span>Poche</span>
+                    <span class="dot green"></span>
+                </div>
+            </div>
+
+            <section class="selection-section">
+                <h3 class="section-label">Poche(s) sélectionnée(s)</h3>
+                <div class="selection-list">
+                    <div class="selection-card">
+                        <div class="selection-info">
+                            <span class="dot yellow"></span>
+                            <span class="text"><strong>1x</strong> Poche STAYSAFE 1,5% 2L</span>
+                        </div>
+                        <span class="quantity">2000 ml</span>
+                    </div>
+                    <div class="selection-card">
+                        <div class="selection-info">
+                            <span class="dot green"></span>
+                            <span class="text"><strong>1x</strong> Poche STAYSAFE 2,3% 2L</span>
+                        </div>
+                        <span class="quantity">2000 ml</span>
+                    </div>
+                </div>
+            </section>
+
+            <section class="input-section">
+                <div class="form-card">
+                    <h3 class="section-label dark">Saisie obligatoire</h3>
+                    
+                    <div class="input-icons-group">
+                        <div class="icon-with-arrow">
+                            <i data-lucide="user"></i>
+                            <i data-lucide="chevron-down" class="arrow-small"></i>
+                        </div>
+                        <i data-lucide="refresh-cw" class="refresh-icon"></i>
+                        <div class="icon-with-arrow">
+                            <i data-lucide="user"></i>
+                            <i data-lucide="chevron-up" class="arrow-small up"></i>
+                        </div>
+                    </div>
+
+                    <div class="input-grid">
+                        <div class="input-field">
+                            <input type="number" placeholder="Volume entrée" id="volEntree">
+                        </div>
+                        <div class="input-field">
+                            <input type="number" placeholder="Volume sortie" id="volSortie">
+                        </div>
+                    </div>
+
+                    <button class="submit-btn-success" id="finishExchange">
+                        <i data-lucide="check-circle"></i>
+                        <span>Échange terminé</span>
+                    </button>
+                </div>
+            </section>
+        </main>
+
+        <button class="fab voice-btn" aria-label="Commande vocale">
+            <i data-lucide="mic"></i>
+        </button>
+
+        <div class="voice-toolbox" id="voiceToolbox">
+            <div class="toolbox-header">
+                <div class="recording-indicator">
+                    <span class="rec-dot"></span>
+                    <span>Enregistrement...</span>
+                </div>
+                <div class="wave-container">
+                    <span class="wave-bar"></span>
+                    <span class="wave-bar"></span>
+                    <span class="wave-bar"></span>
+                    <span class="wave-bar"></span>
+                    <span class="wave-bar"></span>
+                </div>
+            </div>
+            <div class="toolbox-content">
+                <p id="transcriptText">Bda thdr...</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="data-manager.js"></script>
+    <script src="voice-assistant.js"></script>
+    <script src="exchange-script.js"></script>
+</body>
+</html>

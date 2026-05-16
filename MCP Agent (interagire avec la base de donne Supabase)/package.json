@@ -1,0 +1,25 @@
+{
+  "name": "pdailysis-mcp-server",
+  "version": "1.0.0",
+  "description": "Pdailysis MCP Server",
+  "main": "dist/index.js",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsc --watch",
+    "test": "npm run build && npx cross-env SUPABASE_URL=http://test.com SUPABASE_ANON_KEY=test node --experimental-test-module-mocks --test dist/__tests__/handlers.test.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.5.0",
+    "@supabase/supabase-js": "^2.48.1",
+    "dotenv": "^16.4.7",
+    "zod": "^3.24.2",
+    "zod-to-json-schema": "^3.25.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.4",
+    "cross-env": "^10.1.0",
+    "typescript": "^5.7.3"
+  }
+}
